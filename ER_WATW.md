@@ -11,8 +11,16 @@ The hierarchical nature of the structure makes for a straightforward model. A sp
 
 # 2. Academic Structure
 
-Courses are handled with a classical many-to-many, with each academic level having two semesters. Professors can be in charge of a course (a.k.a. a teacher) or an assist in TPs and/or TDs are in charge of a TP and/or TD and are course-specific.
+Courses are handled with a classical many-to-many, with each academic level having two semesters.
 
 <div align="center">
 	<img src="./assets/ERDs/academic_structure.svg">
+</div>
+ 
+# 3. Teaching Structure
+
+Professors can be in charge of a course (a.k.a. a teacher) or an assist in TPs and/or TDs are in charge of a TP and/or TD and are course-specific.
+
+<div align="center">
+	<img src="./assets/ERDs/teaching_structure.svg">
 </div>

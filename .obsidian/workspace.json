@@ -11,14 +11,12 @@
             "id": "b1e372d49d121965",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "ER_WATW.md",
-                "mode": "source",
-                "source": false
+                "file": "assets/ERDs/academic_structure.svg"
               },
-              "icon": "lucide-file",
-              "title": "ER_WATW"
+              "icon": "lucide-image",
+              "title": "academic_structure"
             }
           }
         ]
@@ -161,7 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "SCHEMA.md",
+                "file": "ER_WATW.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -185,7 +183,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -201,11 +200,15 @@
   },
   "active": "b1e372d49d121965",
   "lastOpenFiles": [
-    "assets/ERDs/academic_structure.svg",
+    "assets/ERDs/teaching_structure.svg",
     "assets/ERDs/pedagogical_structure.svg",
+    "assets/ERDs/academic_structure.svg",
     "ER_WATW.md",
-    "2026-10-10.md",
     "assets/ERDs/academic_structure.dbml~",
+    "assets/ERDs/teaching_structure.dbml~",
+    "assets/ERDs/teaching_structure.dbml",
+    "assets/ERDs/academic_structure 1.svg",
+    "2026-10-10.md",
     "README.md",
     "assets/ERDs/4913",
     "CdC_WATW.md",
@@ -218,13 +221,10 @@
     "assets/preliminary_modelization.svg",
     "assets/ERDs",
     "SCHEMA.md~",
-    "4913",
-    "SCHEMA.dbml",
     "ERDs/preliminary_modelization.png",
     "Entity-Relation_Diagrams/enrollment_structure.svg",
     "Entity-Relation_Diagrams/preliminary_modelization.svg",
     "Entity-Relation_Diagrams/pedagogical_structure.svg",
-    "pedagogical_structure.svg",
-    "pedagogical_structure.png"
+    "pedagogical_structure.svg"
   ]
 }

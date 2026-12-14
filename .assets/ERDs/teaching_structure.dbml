@@ -1,4 +1,6 @@
 
+// 1. Pedagogical Structure
+
 Table sections {
   id integer [pk, increment]
   academic_level_id integer [not null]
@@ -12,26 +14,18 @@ Table groups {
   section_id integer [not null]
 }
 
-
-Table degree_programs {
-  id integer [pk, increment]
-  // e.g. "Intelligence Artificiel" or "Science et Technologies"
-  name varchar [not null]
-  // an abreviation of the name e.g. "AI" or "GL" for "Genie Logiciel"
-  acronyme varchar [not null]
-  // wether it's a Master's or a Licence/Bachelor's degree
-  cycle varchar [not null]
-}
-
-
 // 2. Academic Structure
 
-
-Table courses {
+Table semester_courses {
   id integer [pk, increment]
-  name varchar [not null]
+  semester_id integer [not null]
+  course_id integer [not null]
+  num_td integer [not null]
+  num_tp integer [not null]
+  coef integer
 }
 
+// 3. Teaching Structure
 
 Table professors {
   id integer [pk, increment]
@@ -57,31 +51,6 @@ Table course_teacher {
   section_id integer [not null]
 }
 
-
-Table semesters {
-  id integer [pk, increment]
-  degree_program_id integer [not null]
-  number integer [not null]
-}
-
-
-Table semester_courses {
-  id integer [pk, increment]
-  semester_id integer [not null]
-  course_id integer [not null]
-  has_td boolean [not null]
-  num_td integer [not null]
-  has_tp boolean [not null]
-  num_tp integer [not null]
-  coef integer
-}
-
-
-Ref: semester_courses.course_id > courses.id
-
-Ref: semester_courses.semester_id > semesters.id
-
-Ref: semesters.degree_program_id > degree_programs.id
 
 Ref: course_assistant.course_id > semester_courses.id
 
