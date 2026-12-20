@@ -53,7 +53,11 @@ Vaults can hold tags containing the school or higher education institution, cour
 
 ### ⁠3.2.1. ⁠Study Groups
 
+Cohorts of students preparing that share common interest or work towards a common goal (e.g. BAC preparation) can work together and study in groups
+
 ### ⁠3.2.2. ⁠Mentorship
+
+Senior students that are passionate and experienced in a field that is adjacent but not unrelated to academics (e.g. Professional fields such as AI or Cyber Security, competitive mathematics and programming, ....) can mentor small teams and work with them so as to introduce them and grow communities around common interests.
 
 ## ⁠3.3. ⁠Tools
 

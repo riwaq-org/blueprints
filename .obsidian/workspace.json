@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "WATW/ER_WATW.md",
+                "file": "Riwaq/CdC_Riwaq.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ER_WATW"
+              "title": "CdC_Riwaq"
             }
           },
           {
@@ -212,8 +212,9 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "e36cc3b849affe12",
+  "active": "f99ace9c6a3ecf8b",
   "lastOpenFiles": [
+    "WATW/ER_WATW.md",
     "WATW/CdC_WATW.md",
     "Riwaq/CdC_Riwaq.md",
     "Excalidraw/riwaq_meta-vault_illustration.excalidraw.md",
@@ -240,7 +241,6 @@
     "README.md",
     "WATW",
     "Riwaq",
-    "WATW/ER_WATW.md",
     "assets/ERDs/teaching_structure.dbml",
     "assets/ERDs/pedagogical_structure.dbml",
     "assets/ERDs/academic_structure.dbml",
