@@ -1,7 +1,7 @@
 
-# 1. Context Overview
+# ⁠1. ⁠1. Context Overview
 
-In this section, we'll only cover *les grandes lignes* without going into details, we will address further specifics in the [[#3. Use Cases]] section.
+In this section, we'll only cover *les grandes lignes* without going into details, we will address further specifics in the [[#⁠3. ⁠3. Use Cases]] section.
 
 In a typical Algerian university, the pedagogical structure follows a standard grouping of students defined by the LMD system.
 
@@ -24,15 +24,15 @@ Other types of exams:
 - **Doublants:** repeating the year
 Each with its own **grading policy.**
 
-# 2. Scope
+# ⁠2. ⁠2. Scope
 
 This app should be centered arround the use of a single professor to manage his classes.
 
-# 3. Use Cases
+# ⁠3. ⁠3. Use Cases
  
 We'll start by defining the basic use cases that the user will have in this software.
 
-## ⁠3.1. Manage courses
+## ⁠3.1. ⁠Manage courses
 
 **Courses change with the semester**<br>Resit sessions take place towards the end of the year, the software must operate on a year-to-year basis. One possible implementation is to allow the user to select courses according to the semester of the degree program.
 

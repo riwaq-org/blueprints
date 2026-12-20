@@ -1,0 +1,133 @@
+{
+  "name": "默认",
+  "levels": {
+    "h1": {
+      "prefix": "",
+      "numeral": "arabic",
+      "suffix": ".",
+      "numberSeparator": ".",
+      "titleSeparator": " ",
+      "inherit": true,
+      "inheritDepth": null
+    },
+    "h2": {
+      "prefix": "",
+      "numeral": "arabic",
+      "suffix": ".",
+      "numberSeparator": ".",
+      "titleSeparator": " ",
+      "inherit": true,
+      "inheritDepth": null
+    },
+    "h3": {
+      "prefix": "",
+      "numeral": "arabic",
+      "suffix": ".",
+      "numberSeparator": ".",
+      "titleSeparator": " ",
+      "inherit": true,
+      "inheritDepth": null
+    },
+    "h4": {
+      "prefix": "",
+      "numeral": "arabic",
+      "suffix": ".",
+      "numberSeparator": ".",
+      "titleSeparator": " ",
+      "inherit": true,
+      "inheritDepth": null
+    },
+    "h5": {
+      "prefix": "",
+      "numeral": "arabic",
+      "suffix": ".",
+      "numberSeparator": ".",
+      "titleSeparator": " ",
+      "inherit": true,
+      "inheritDepth": null
+    },
+    "h6": {
+      "prefix": "",
+      "numeral": "arabic",
+      "suffix": ".",
+      "numberSeparator": ".",
+      "titleSeparator": " ",
+      "inherit": true,
+      "inheritDepth": null
+    }
+  },
+  "whitelist": [
+    {
+      "text": "目录",
+      "match": "exact"
+    },
+    {
+      "text": "Contents",
+      "match": "exact"
+    },
+    {
+      "text": "附录",
+      "match": "exact"
+    },
+    {
+      "text": "Appendix",
+      "match": "exact"
+    },
+    {
+      "text": "附图",
+      "match": "exact"
+    },
+    {
+      "text": "Figures",
+      "match": "exact"
+    },
+    {
+      "text": "附表",
+      "match": "exact"
+    },
+    {
+      "text": "Tables",
+      "match": "exact"
+    },
+    {
+      "text": "参考文献",
+      "match": "exact"
+    },
+    {
+      "text": "References",
+      "match": "exact"
+    },
+    {
+      "text": "致谢",
+      "match": "exact"
+    },
+    {
+      "text": "Acknowledgements",
+      "match": "exact"
+    },
+    {
+      "text": "摘要",
+      "match": "exact"
+    },
+    {
+      "text": "Abstract",
+      "match": "exact"
+    },
+    {
+      "text": "索引",
+      "match": "exact"
+    },
+    {
+      "text": "Index",
+      "match": "exact"
+    }
+  ],
+  "skipFill": {
+    "mode": "fill",
+    "placeholder": "0"
+  },
+  "topLevel": 1,
+  "bottomLevel": 6,
+  "startIndex": 1,
+  "ancestorNumeral": "self"
+}

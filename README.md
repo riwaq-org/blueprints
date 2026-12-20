@@ -1,5 +1,5 @@
 
-# English
+# ⁠1. ⁠English
 
 The goal of the Mannara project is creating a suit of software applications to make life easier for both students and professors, in what should take the form of an information system that is fidéle and pragmatic to how all universities in Algeria actually function, as prescribed by the ministry of higher education's standards.
 
@@ -7,7 +7,7 @@ In this documentation, we will iteratively adopt modelization and architectural 
 
 The history of decisions shall be saved in version control and any contribution or discussion regarding any aspect of the project is welcome so there's no need to hestiate to submit a PR.
 
-# عربية
+# ⁠2. ⁠عربية
 
 يتمثل هدف مشروع **منارة (Mannara)** في إنشاء مجموعة من التطبيقات البرمجية التي من شأنها تسهيل حياة كلٍّ من الطلبة والأساتذة، على أن تتخذ في نهاية المطاف شكل **نظام معلومات** يكون وفيًّا وعمليًا لكيفية عمل جميع الجامعات في الجزائر على أرض الواقع، وفقًا لما تنص عليه معايير وزارة التعليم العالي والبحث العلمي.
 

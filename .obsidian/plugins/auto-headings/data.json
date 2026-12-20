@@ -1,0 +1,162 @@
+{
+  "autoNumber": true,
+  "debounceDelay": 300,
+  "pathRules": [
+    {
+      "pattern": "/",
+      "template": "默认",
+      "mode": "write"
+    }
+  ],
+  "language": "auto",
+  "updateBacklinks": true,
+  "backlinksIntroShown": true,
+  "retired": false,
+  "headingLinkSuggestEnabled": false,
+  "headingMenuEnabled": true,
+  "statusBarMenuEnabled": true,
+  "headingSuggestOffMigrated": true,
+  "vcIntegrationMode": "off",
+  "templateHistory": {
+    "默认": [
+      {
+        "at": 1797738127120,
+        "style": {
+          "levels": {
+            "h1": {
+              "prefix": "",
+              "numeral": "arabic",
+              "suffix": ".",
+              "numberSeparator": ".",
+              "titleSeparator": " ",
+              "inherit": true,
+              "inheritDepth": null
+            },
+            "h2": {
+              "prefix": "",
+              "numeral": "arabic",
+              "suffix": ".",
+              "numberSeparator": ".",
+              "titleSeparator": " ",
+              "inherit": true,
+              "inheritDepth": null
+            },
+            "h3": {
+              "prefix": "",
+              "numeral": "arabic",
+              "suffix": ".",
+              "numberSeparator": ".",
+              "titleSeparator": " ",
+              "inherit": true,
+              "inheritDepth": null
+            },
+            "h4": {
+              "prefix": "",
+              "numeral": "arabic",
+              "suffix": ".",
+              "numberSeparator": ".",
+              "titleSeparator": " ",
+              "inherit": true,
+              "inheritDepth": null
+            },
+            "h5": {
+              "prefix": "",
+              "numeral": "arabic",
+              "suffix": ".",
+              "numberSeparator": ".",
+              "titleSeparator": " ",
+              "inherit": true,
+              "inheritDepth": null
+            },
+            "h6": {
+              "prefix": "",
+              "numeral": "arabic",
+              "suffix": ".",
+              "numberSeparator": ".",
+              "titleSeparator": " ",
+              "inherit": true,
+              "inheritDepth": null
+            }
+          },
+          "topLevel": 1,
+          "bottomLevel": 6,
+          "startIndex": 1,
+          "skipFill": {
+            "mode": "fill",
+            "placeholder": "0"
+          },
+          "ancestorNumeral": "self"
+        }
+      },
+      {
+        "at": 1797738127117,
+        "style": {
+          "levels": {
+            "h1": {
+              "prefix": "",
+              "numeral": "arabic",
+              "suffix": "",
+              "numberSeparator": ".",
+              "titleSeparator": " ",
+              "inherit": true,
+              "inheritDepth": null
+            },
+            "h2": {
+              "prefix": "",
+              "numeral": "arabic",
+              "suffix": "",
+              "numberSeparator": ".",
+              "titleSeparator": " ",
+              "inherit": true,
+              "inheritDepth": null
+            },
+            "h3": {
+              "prefix": "",
+              "numeral": "arabic",
+              "suffix": "",
+              "numberSeparator": ".",
+              "titleSeparator": " ",
+              "inherit": true,
+              "inheritDepth": null
+            },
+            "h4": {
+              "prefix": "",
+              "numeral": "arabic",
+              "suffix": "",
+              "numberSeparator": ".",
+              "titleSeparator": " ",
+              "inherit": true,
+              "inheritDepth": null
+            },
+            "h5": {
+              "prefix": "",
+              "numeral": "arabic",
+              "suffix": "",
+              "numberSeparator": ".",
+              "titleSeparator": " ",
+              "inherit": true,
+              "inheritDepth": null
+            },
+            "h6": {
+              "prefix": "",
+              "numeral": "arabic",
+              "suffix": "",
+              "numberSeparator": ".",
+              "titleSeparator": " ",
+              "inherit": true,
+              "inheritDepth": null
+            }
+          },
+          "topLevel": 2,
+          "bottomLevel": 6,
+          "startIndex": 1,
+          "skipFill": {
+            "mode": "fill",
+            "placeholder": "0"
+          },
+          "ancestorNumeral": "self"
+        }
+      }
+    ]
+  }
+}
