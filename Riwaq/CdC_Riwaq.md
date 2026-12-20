@@ -31,7 +31,9 @@ This document is not meant to be used as a comprehensive reference. This is my f
 
 A **vault**, in its most primary definition, is a folder hosted on the platform that contains course materials such as: YouTube Videos, PDF documents, scanned notes or notebooks, books, previous test & exam examples, etc....
 
-![An example of a Vault's content](riwaq_vault_illustration.excalidraw.md)
+<div align="center">
+	<img src="../Excalidraw/riwaq_vault_illustration.excalidraw.svg">
+</div>
 
 It will optionally but preferably contain material pertaining to at least one of the following:
 
@@ -41,7 +43,9 @@ It will optionally but preferably contain material pertaining to at least one of
 
 Note that "at least" means they are not mutually exclusive. For example, a vault about the 'Calculus' topic may also contain a timeline or roadmap featuring relevant high-school courses and subsequently pointing to their corresponding vault if existent.
 
-![An example of a Vault's content](riwaq_meta-vault_illustration.excalidraw.md)
+<div align="center">
+	<img src="../Excalidraw/riwaq_meta-vault_illustration.excalidraw.svg">
+</div>
 
 Vaults can hold tags containing the school or higher education institution, course name, and professor. Eventually, we hope for the ability to search and Index by those tags across primary and higher education.
 

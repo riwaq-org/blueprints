@@ -8,7 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b1e372d49d121965",
+            "id": "e36cc3b849affe12",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -19,18 +19,6 @@
               },
               "icon": "lucide-file",
               "title": "CdC_Riwaq"
-            }
-          },
-          {
-            "id": "e36cc3b849affe12",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/riwaq_vault_illustration.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "riwaq_vault_illustration.excalidraw"
             }
           },
           {
@@ -107,8 +95,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "b7b6f270e7ec7835",
@@ -225,39 +212,40 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "b1e372d49d121965",
+  "active": "e36cc3b849affe12",
   "lastOpenFiles": [
     "Excalidraw/riwaq_meta-vault_illustration.excalidraw.md",
-    "Excalidraw/riwaq_vault_illustration.excalidraw.md",
-    "assets/icons/MaterialSymbolsLink.svg",
+    "Excalidraw/riwaq_meta-vault_illustration.excalidraw.svg",
     "Riwaq/CdC_Riwaq.md",
-    "Riwaq/Essay.md",
-    "assets/icons/MdiFile.svg",
+    "Excalidraw/riwaq_vault_illustration.excalidraw.md",
+    "Excalidraw/riwaq_vault_illustration.excalidraw.svg",
+    "assets/diagrams",
+    "Riwaq/CdC_Riwaq.md~",
     "assets/icons/youtube-vectorlogozone-icon.svg",
+    "assets/icons/MdiFile.svg",
+    "assets/icons/MaterialSymbolsLink.svg",
+    "assets/icons/MaterialSymbolsFolder.svg",
     "assets/icons/MaterialIconThemePdf.svg",
     "assets/icons",
+    "assets/ERDs/teaching_structure.svg",
+    "assets/ERDs/pedagogical_structure.svg",
+    "assets/ERDs/academic_structure.svg",
+    "assets/ERDs",
+    "assets/riwaq_vault_illustration.excalidraw.md",
+    "Riwaq/Essay.md",
     "Untitled.md",
     "Riwaq/Riwaq_history.md",
-    "assets/icons/MaterialSymbolsFolder.svg",
     "Excalidraw",
     "README.md",
     "WATW",
     "Riwaq",
     "WATW/CdC_WATW.md",
     "WATW/ER_WATW.md",
-    "assets/ERDs/teaching_structure.svg",
     "assets/ERDs/teaching_structure.dbml",
     "assets/ERDs/pedagogical_structure.dbml",
-    "assets/ERDs/pedagogical_structure.svg",
-    "assets/ERDs/academic_structure.svg",
     "assets/ERDs/academic_structure.dbml",
-    "assets/ERDs",
-    "assets",
-    "assets/ERDs/academic_structure.dbml~",
-    "assets/ERDs/academic_structure 1.svg",
     "2026-10-10.md",
     "test.md",
-    "SCHEMA.md",
-    "assets/preliminary_modelization.svg"
+    "SCHEMA.md"
   ]
 }
