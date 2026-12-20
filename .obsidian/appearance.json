@@ -1,4 +1,7 @@
 {
   "cssTheme": "",
-  "showRibbon": true
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "print"
+  ]
 }

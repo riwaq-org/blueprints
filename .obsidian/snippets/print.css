@@ -1,0 +1,75 @@
+@media print {
+  /* Level 1 */
+  .markdown-rendered ul > li {
+    list-style-type: "■   " !important;
+  }
+  .markdown-rendered ul > li::marker {
+    content: "■   " !important;
+    font-size: 0.7em;
+    color: #000;
+  }
+
+  /* Level 2 */
+  .markdown-rendered ul ul > li {
+    list-style-type: "–   " !important;
+  }
+  .markdown-rendered ul ul > li::marker {
+    content: "–   " !important;
+    font-size: 1em;
+  }
+
+  /* Level 3 */
+  .markdown-rendered ul ul ul > li {
+    list-style-type: "□   " !important;
+  }
+  .markdown-rendered ul ul ul > li::marker {
+    content: "□   " !important;
+    font-size: 0.8em;
+  }
+
+  /* Numbered lists */
+  .markdown-rendered ol > li::marker {
+    font-weight: 700;
+  }
+
+  /* Smaller base font for printed/PDF output */
+  .markdown-rendered,
+  .print .markdown-rendered {
+    font-size: 10pt;
+    line-height: 1.4;
+  }
+
+  .markdown-rendered h1 { font-size: 1.6em; }
+  .markdown-rendered h2 { font-size: 1.35em; }
+  .markdown-rendered h3 { font-size: 1.15em; }
+
+  .markdown-rendered code,
+  .markdown-rendered pre {
+    font-size: 0.9em;
+  }
+
+  /* Keep callouts (> [!note] etc.) from splitting across pages */
+  .callout {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* Other blocks you probably don't want split */
+  .markdown-rendered pre,
+  .markdown-rendered blockquote,
+  .markdown-rendered table,
+  .markdown-rendered img,
+  .markdown-rendered tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* Keep headings with the content that follows them */
+  .markdown-rendered h1,
+  .markdown-rendered h2,
+  .markdown-rendered h3,
+  .markdown-rendered h4 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+}
