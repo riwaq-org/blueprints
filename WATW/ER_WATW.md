@@ -11,11 +11,7 @@ The hierarchical nature of the structure makes for a straightforward model. A sp
 
 # ⁠2. ⁠Academic Structure
 
-Courses are handled with a classical many-to-many, with each academic level having two semesters.
-
-<div align="center">
-	<img src="../assets/ERDs/academic_structure.svg">
-</div>
+Designed as part of [[ER_WAIW]] 
  
 # ⁠3. ⁠Teaching Structure
 

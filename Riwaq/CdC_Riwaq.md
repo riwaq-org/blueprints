@@ -50,12 +50,15 @@ Note that "at least" means they are not mutually exclusive. For example, a vault
 Vaults can hold tags containing the school or higher education institution, course name, and professor. Eventually, we hope for the ability to search and Index by those tags across primary and higher education.
 
 ## ⁠3.2. ⁠Social Forums
+### ⁠3.2.1. ⁠Forums
 
-### ⁠3.2.1. ⁠Study Groups
+Sujet de conversation autour des quelles plaground dans lequelle les utilisateur vont faire connaissance
+
+### ⁠3.2.2. ⁠Study Groups
 
 Cohorts of students preparing that share common interest or work towards a common goal (e.g. BAC preparation) can work together and study in groups
 
-### ⁠3.2.2. ⁠Mentorship
+### ⁠3.2.3. ⁠Mentorship
 
 Senior students that are passionate and experienced in a field that is adjacent but not unrelated to academics (e.g. Professional fields such as AI or Cyber Security, competitive mathematics and programming, ....) can mentor small teams and work with them so as to introduce them and grow communities around common interests.
 

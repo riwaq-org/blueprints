@@ -6,6 +6,11 @@
       "pattern": "/",
       "template": "默认",
       "mode": "write"
+    },
+    {
+      "pattern": "README.md",
+      "template": "$none",
+      "mode": "virtual"
     }
   ],
   "language": "auto",

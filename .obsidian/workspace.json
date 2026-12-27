@@ -4,33 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "686345271b6d6056",
+        "id": "836f5ec291477a74",
         "type": "tabs",
         "children": [
           {
-            "id": "e36cc3b849affe12",
+            "id": "ee5a5e2e43df84f5",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Riwaq/CdC_Riwaq.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "CdC_Riwaq"
-            }
-          },
-          {
-            "id": "738ae813f99d8db5",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/riwaq_meta-vault_illustration.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "riwaq_meta-vault_illustration.excalidraw"
+              "title": "New tab"
             }
           }
         ]
@@ -95,7 +79,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "b7b6f270e7ec7835",
@@ -197,7 +182,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -209,14 +195,26 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-git:Open Git source control": false,
-      "obsidian-excalidraw-plugin:New drawing": false
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "drawio-editor:Create new drawio diagram": false
     }
   },
-  "active": "f99ace9c6a3ecf8b",
+  "active": "ee5a5e2e43df84f5",
   "lastOpenFiles": [
+    "WAIW/ER_WAIW.md",
+    "WAIW/CdC_WAIW.md",
+    "assets/ERDs/universities.svg",
+    "README.md",
     "WATW/ER_WATW.md",
+    "assets/ERDs/teaching_structure.svg",
+    "assets/ERDs/academic_structure.svg",
+    "WAIW",
+    "Qamch/CdC_Qamch.md",
     "WATW/CdC_WATW.md",
     "Riwaq/CdC_Riwaq.md",
+    "Qamch/Untitled Diagram 1797900994162.drawio",
+    "Untitled Diagram 1797900962610.drawio",
+    "Qamch",
     "Excalidraw/riwaq_meta-vault_illustration.excalidraw.md",
     "Excalidraw/riwaq_meta-vault_illustration.excalidraw.svg",
     "Excalidraw/riwaq_vault_illustration.excalidraw.md",
@@ -229,21 +227,12 @@
     "assets/icons/MaterialSymbolsFolder.svg",
     "assets/icons/MaterialIconThemePdf.svg",
     "assets/icons",
-    "assets/ERDs/teaching_structure.svg",
-    "assets/ERDs/pedagogical_structure.svg",
-    "assets/ERDs/academic_structure.svg",
     "assets/ERDs",
     "assets/riwaq_vault_illustration.excalidraw.md",
     "Riwaq/Essay.md",
-    "Untitled.md",
     "Riwaq/Riwaq_history.md",
     "Excalidraw",
-    "README.md",
     "WATW",
-    "Riwaq",
-    "assets/ERDs/teaching_structure.dbml",
-    "assets/ERDs/pedagogical_structure.dbml",
-    "assets/ERDs/academic_structure.dbml",
     "2026-10-10.md",
     "test.md",
     "SCHEMA.md"
