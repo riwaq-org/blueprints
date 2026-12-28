@@ -9,14 +9,15 @@ The hierarchical nature of the structure makes for a straightforward model. A sp
 	<img src="../assets/ERDs/pedagogical_structure.svg">
 </div>
 
-# ⁠2. ⁠Academic Structure
-
-Designed as part of [[ER_WAIW]] 
- 
-# ⁠3. ⁠Teaching Structure
+# ⁠2. ⁠Teaching Structure
 
 Professors can be in charge of a course (a.k.a. a teacher) or an assist in TPs and/or TDs are in charge of a TP and/or TD and are course-specific.
 
 <div align="center">
 	<img src="../assets/ERDs/teaching_structure.svg">
 </div>
+
+# ⁠3. ⁠Academia Structure
+
+Designed as part of [[ER_WAIW]] 
+ 

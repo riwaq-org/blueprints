@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "WAIW/ER_WAIW.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,24 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "ER_WAIW"
+            }
+          },
+          {
+            "id": "40bdd4f9a3d46e59",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "WATW/ER_WATW.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "ER_WATW"
             }
           }
         ]
@@ -86,8 +103,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "b7b6f270e7ec7835",
@@ -207,13 +223,18 @@
   },
   "active": "ee5a5e2e43df84f5",
   "lastOpenFiles": [
-    "WAIW/ER_WAIW.md",
-    "WAIW/CdC_WAIW.md",
-    "assets/ERDs/universities.svg",
-    "README.md",
     "WATW/ER_WATW.md",
+    "WAIW/ER_WAIW.md",
     "assets/ERDs/teaching_structure.svg",
+    "assets/ERDs/pedagogical_structure.svg",
+    "Untitled 1.md",
+    "Untitled.md",
+    "assets/ERDs/academia_structure.svg",
+    "assets/ERDs/universities.svg",
     "assets/ERDs/academic_structure.svg",
+    "vault open.md",
+    "README.md",
+    "WAIW/CdC_WAIW.md",
     "WAIW",
     "Qamch/CdC_Qamch.md",
     "WATW/CdC_WATW.md",
@@ -230,8 +251,6 @@
     "assets/icons/youtube-vectorlogozone-icon.svg",
     "assets/icons/MdiFile.svg",
     "assets/icons/MaterialSymbolsLink.svg",
-    "assets/icons/MaterialSymbolsFolder.svg",
-    "assets/icons/MaterialIconThemePdf.svg",
     "assets/icons",
     "assets/ERDs",
     "assets/riwaq_vault_illustration.excalidraw.md",
