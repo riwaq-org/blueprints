@@ -1,0 +1,85 @@
+
+
+Table semesters {
+  id integer [pk, increment]
+  program_offering_id integer [not null]
+  number integer [not null]
+}
+
+
+Table courses {
+  id integer [pk, increment]
+  name varchar [not null]
+  acronyme varchar [not null]
+}
+
+
+Table course_offerings {
+  id integer [pk, increment]
+  semester_id integer [not null]
+  course_id integer [not null]
+  num_td integer [not null]
+  num_tp integer [not null]
+  coef integer
+}
+
+
+Ref: course_offerings.course_id > courses.id
+
+Ref: course_offerings.semester_id > semesters.id
+
+Ref: semesters.program_offering_id > program_offerings.id
+
+
+// 1. Pedagogical Structure
+
+Table degree_programs {
+  id integer [pk, increment]
+  // e.g. "Intelligence Artificiel" or "Science et Technologies"
+  name varchar [not null]
+  // an abreviation of the name e.g. "AI" or "GL" for "Genie Logiciel"
+  acronyme varchar [not null]
+  // wether it's a Master's or a Licence/Bachelor's degree
+  cycle varchar [not null]
+}
+
+// 2. Universities Ontology
+
+Table universities {
+  id integer [pk, increment]
+  name varchar [not null]
+  organizational_unit_id integer [not null]
+}
+
+Table program_offerings {
+  id integer [pk, increment]
+  degree_program_id integer [not null]
+  coverage_id integer [not null]
+}
+
+Table domaines {
+  id integer [pk, increment]
+  name varchar [not null]
+}
+
+Table domain_coverages {
+  id integer [pk, increment]
+  organizational_unit_id integer [not null]
+  domain_id integer [not null]
+}
+
+Table organizational_units {
+  id integer [pk, increment]
+  kind varchar [not null]
+}
+
+
+Ref: universities.organizational_unit_id > organizational_units.id
+
+Ref: program_offerings.coverage_id > domain_coverages.id
+
+Ref: program_offerings.degree_program_id > degree_programs.id
+
+Ref: domain_coverages.organizational_unit_id > organizational_units.id
+
+Ref: domain_coverages.domain_id > domaines.id

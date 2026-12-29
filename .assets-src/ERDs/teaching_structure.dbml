@@ -16,7 +16,7 @@ Table groups {
 
 // 2. Academic Structure
 
-Table curriculum_courses {
+Table course_offerings {
   id integer [pk, increment]
   semester_id integer [not null]
   course_id integer [not null]
@@ -24,6 +24,7 @@ Table curriculum_courses {
   num_tp integer [not null]
   coef integer
 }
+
 
 // 3. Teaching Structure
 
@@ -52,7 +53,7 @@ Table course_teacher {
 }
 
 
-Ref: course_assistant.course_id > curriculum_courses.id
+Ref: course_assistant.course_id > course_offerings.id
 
 Ref: course_assistant.group_id > groups.id
 
@@ -60,6 +61,6 @@ Ref: course_assistant.professor_id > professors.id
 
 Ref: course_teacher.professor_id > professors.id
 
-Ref: course_teacher.course_id > curriculum_courses.id
+Ref: course_teacher.course_id > course_offerings.id
 
 Ref: course_teacher.section_id > sections.id
