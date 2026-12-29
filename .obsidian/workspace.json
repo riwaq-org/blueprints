@@ -41,7 +41,8 @@
               "title": "ER_WATW"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -103,7 +104,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "b7b6f270e7ec7835",
@@ -205,7 +207,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -221,15 +224,15 @@
       "drawio-editor:Create new drawio diagram": false
     }
   },
-  "active": "ee5a5e2e43df84f5",
+  "active": "40bdd4f9a3d46e59",
   "lastOpenFiles": [
-    "WATW/ER_WATW.md",
     "WAIW/ER_WAIW.md",
+    "assets/ERDs/academia_structure.svg",
+    "WATW/ER_WATW.md",
     "assets/ERDs/teaching_structure.svg",
     "assets/ERDs/pedagogical_structure.svg",
     "Untitled 1.md",
     "Untitled.md",
-    "assets/ERDs/academia_structure.svg",
     "assets/ERDs/universities.svg",
     "assets/ERDs/academic_structure.svg",
     "vault open.md",
